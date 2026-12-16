@@ -1,4 +1,4 @@
-<div align="center"><img src="docs/meow-hero.svg" width="100%" alt="Scientific Python"/></div>
+<div align="center"><img src="docs/meow-original.svg" width="100%" alt="Scientific Python"/></div>
 
 This fork preserves the original University of Padua course documentation and includes student coursework.
 
