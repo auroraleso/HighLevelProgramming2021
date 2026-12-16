@@ -1,3 +1,7 @@
+<div align="center"><img src="docs/meow-hero.svg" width="100%" alt="Scientific Python"/></div>
+
+This fork preserves the original University of Padua course documentation and includes student coursework.
+
 # High Level Programming
 
 This is the official repository of the course, and contains the Jupyter Notebooks guiding students through the world of data analysis with python.
@@ -102,4 +106,5 @@ The following instructions need to be followed any time a new local repository i
    `git push origin <BranchName>`
 
    * When appropriate, propagate your development also to the repo you originally forked (upstream). For that you need to go for a pull request, which is done from GitHub. Pay attention to set the correct starting and destination branches.
+
 
